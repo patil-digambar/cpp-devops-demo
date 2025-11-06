@@ -1,0 +1,4 @@
+apiVersion: v2
+name: cpp-ci-cd-sample
+version: 0.1.0
+appVersion: "latest"

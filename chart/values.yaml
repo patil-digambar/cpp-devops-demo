@@ -1,0 +1,4 @@
+replicaCount: 1
+image:
+  repository: cpp-devops-demo
+  tag: latest

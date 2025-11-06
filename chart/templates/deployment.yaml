@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cpp-devops-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cpp-devops-demo
+  template:
+    metadata:
+      labels:
+        app: cpp-devops-demo
+    spec:
+      containers:
+        - name: cpp-devops-demo
+          image: cpp-devops-demo:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
